@@ -16,12 +16,12 @@ CBITS = 16                      -- crow bit depth
 MAXV  = 10                      -- Eurorack spec
 SLEW  = 0                       -- some of this can be nice
 
-P     = public
-P{res = 8}:range(1, CBITS)
-P{a   = 0}:type('@')
-P{b   = 0}:type('@')
-P{AND = 0}:type('@')
-P{OR  = 0}:type('@')
+P          = public
+P{bitdepth = 8}:range(1, CBITS)
+P{a        = 0}:type('@')
+P{b        = 0}:type('@')
+P{AND      = 0}:type('@')
+P{OR       = 0}:type('@')
 
 function init()
     input[1].mode('stream', 1/2^8)
@@ -43,6 +43,6 @@ function init()
     output[4].slew = SLEW
 end
 
-function volttoint(v)  return math.floor((2^CBITS) / MAXV * v) end
-function digitise(i)   return math.floor(i >> CBITS-P.bits)    end
-function inttovolts(i) return i / 2^P.bits * MAXV              end
+function volttoint(v)  return math.floor((2^CBITS) / MAXV * v)  end
+function digitise(i)   return math.floor(i >> CBITS-P.bitdepth) end
+function inttovolts(i) return i / 2^P.bitdepth * MAXV           end
