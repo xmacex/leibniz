@@ -7,6 +7,8 @@
 --   3 AND        →
 --   4 OR         →
 --
+-- by @xmacex
+--
 -- Strong inspiration from the Xaoc Leibniz Binary Subsystem.
 -- Respect for the innovative idea!
 
