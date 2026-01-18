@@ -13,4 +13,15 @@ Output digitised inputs and their binary AND and OR.
       3 AND        →
       4 OR         →
 
+## leibniz-bittaps.lua
+
+    → 1 signal
+    → 2 sample
+      1 bit 1  →
+      2 bit 2  →
+      3 bit 3  →
+      4 bit 4  →
+
+Also plays jf up to four bits.
+
 Respect for the innovative idea Xaoc!
