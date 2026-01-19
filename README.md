@@ -22,6 +22,10 @@ Output digitised inputs and their binary AND and OR.
       3 bit 3  →
       4 bit 4  →
 
-Also plays jf up to four bits.
+Also plays jf. Options for jf is to mirror the first 4 bit nibble, to output the full second 4 bit nibble on 2N-6N, or use the righthand side of jf to output what overflows crow (e.g. with bitdepth 5 use 6N for the last bit, and with bitdepth 7, use 4N-6N for the last three).
+
+## leibniz-bittaps-jf.lua
+
+Same as above, but with jf disabled by default.
 
 Respect for the innovative idea Xaoc!
